@@ -6,7 +6,7 @@ The food aggregator company has stored the data of different orders made by the 
 
 #TeamWork, #ExploratoryDataAnalysis (variable identification, #UnivariateAnalysis, #BivariateAnalysis), #Python
 
-Link to Project Description
-Link to Project Work
+FoodHub Project Description
+FoodHub Python Code and Analysis
 
 
