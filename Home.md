@@ -4,9 +4,9 @@ Gained a lot of knowledge completing the FoodHub project as part of the Python F
 
 The food aggregator company has stored the data of different orders made by the registered customers in their online portal. They want to analyze the data to draw some actionable insights for the business. Suppose you are hired as a Data Scientist in this company and the Data Science team has shared some of the key questions that need to be answered. Perform the data analysis to find answers to these questions that will help the company to improve the business.
 
-#TeamWork, #ExploratoryDataAnalysis (variable identification, #UnivariateAnalysis, #BivariateAnalysis), #Python
+* **FoodHub Project Description**
+* **FoodHub Python Code and Analysis**
 
-FoodHub Project Description
-FoodHub Python Code and Analysis
+**#TeamWork, #ExploratoryDataAnalysis (variable identification, #UnivariateAnalysis, #BivariateAnalysis), #Python**
 
 
