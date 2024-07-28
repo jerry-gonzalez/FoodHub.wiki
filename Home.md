@@ -13,7 +13,7 @@ In this project, I assumed the role of a Data Scientist for a food aggregator co
 * **Statistical Analysis:** Applied statistical methods to understand data trends and patterns.
 * **Data Visualization:** Utilized Python libraries such as Matplotlib and Seaborn to create insightful visualizations.
 * **Exploratory Data Analysis (EDA):** Conducted EDA to uncover hidden insights and relationships within the data.
-* **Insight Generation: **Derived meaningful insights from the data to support business decisions.
+* **Insight Generation:** Derived meaningful insights from the data to support business decisions.
 * **Reporting and Documentation:** Documented the analysis process and findings comprehensively.
 
 **#TeamWork, #ExploratoryDataAnalysis, #UnivariateAnalysis, #BivariateAnalysis, #Python**
