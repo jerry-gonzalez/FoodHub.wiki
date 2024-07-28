@@ -1,5 +1,5 @@
 # Welcome to My FoodHub Project Work!
-![Python_FoodHub](https://github.com/user-attachments/assets/f04ac7ad-555b-4fc5-ad83-19812e6fcc45)
+![Python_FoodHub](https://jerry-gonzalez.github.io/FoodHub/img/python_foodhub.jpg)
 
 I am excited to share the FoodHub project I completed as part of the Python Foundations module in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my data science expertise.
 
