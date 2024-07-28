@@ -7,7 +7,7 @@ The food aggregator company has stored the data of different orders made by the 
 * [FoodHub Project Description](https://jerry-gonzalez.github.io/FoodHub/)
 * [FoodHub Python Code and Analysis](https://jerry-gonzalez.github.io/FoodHub/Project1_FoodHub_JerryGonzalez.html)
 
-Skills Demonstrated: 
+## Skills Demonstrated: 
 * Data cleaning and preparation
 * Statistical analysis
 * Data visualization using Python libraries such as Matplotlib and Seaborn
