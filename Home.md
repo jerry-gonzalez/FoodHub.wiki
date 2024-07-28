@@ -1,6 +1,4 @@
 # Welcome to My FoodHub Project Work!
-![Python_FoodHub](https://jerry-gonzalez.github.io/FoodHub/img/python_foodhub.jpeg)
-
 <div style="text-align: center;">
    <img src="https://jerry-gonzalez.github.io/FoodHub/img/python_foodhub.jpeg" alt="Alt text" width="50%;">
 
