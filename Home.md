@@ -1,7 +1,7 @@
 # Welcome to My FoodHub Project Work!
-<div style="text-align: center;">
-   <img src="https://jerry-gonzalez.github.io/FoodHub/img/python_foodhub.jpeg" alt="Alt text" width="50%;">
-</div>
+<p align="center">
+   <img src="https://jerry-gonzalez.github.io/FoodHub/img/python_foodhub.jpeg" alt="Alt text" width="50%">
+</p>
 
 I am excited to share the FoodHub project I completed as part of the Python Foundations module in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my data science expertise.
 
