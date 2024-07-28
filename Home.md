@@ -3,7 +3,7 @@
 
 <div style="text-align: center;">
    <img src="https://jerry-gonzalez.github.io/FoodHub/img/python_foodhub.jpeg" alt="Alt text" width="50%;">
-</div>
+
 
 I am excited to share the FoodHub project I completed as part of the Python Foundations module in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my data science expertise.
 
@@ -24,3 +24,5 @@ In this project, I assumed the role of a Data Scientist for a food aggregator co
 **#TeamWork, #ExploratoryDataAnalysis, #UnivariateAnalysis, #BivariateAnalysis, #Python**
 
 This project not only honed my technical skills but also enhanced my ability to derive actionable insights from data, making me well-prepared for a Data Science role.
+
+</div>
